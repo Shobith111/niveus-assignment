@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite databases
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+
+# Service Account Keys
+*.json
